@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thiago Silva, sites e sistemas para quem atende</title>
+<meta name="description" content="Sites e sistemas para psicólogas, advogados, corretores de imóveis e dentistas. Abra as demonstrações e teste no seu navegador.">
+<meta property="og:title" content="Thiago Silva, sites e sistemas para quem atende">
+<meta property="og:description" content="Escolha sua profissão e teste um sistema feito para ela.">
+<meta property="og:image" content="https://thiago-porti.github.io/img/odonto.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23123a68'/%3E%3Cpath d='M8 9h16v4h-6v11h-4V13H8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{--fundo:#123a68;--apoio:#a9efd2;--tinta:#152238;--calma:#56637a;--linha:#d7dee8}
+[data-ramo=psicologia]{--fundo:#2a3d9c;--apoio:#ffb09f}
+[data-ramo=advocacia]{--fundo:#0f3b2e;--apoio:#e3bf7a}
+[data-ramo=imoveis]{--fundo:#1747a0;--apoio:#ffc2ad}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--tinta);font:18px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(2.35rem,5.4vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.9rem,3.6vw,2.9rem);font-weight:800}
+h3{font-size:clamp(1.4rem,2.2vw,1.8rem);font-weight:700}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid #f0a500;outline-offset:3px}
+.faixa{padding-inline:max(5vw,18px)}
+.meio{max-width:1240px;margin-inline:auto}
+.acao{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;background:var(--tinta);color:#fff}
+.acao:hover{text-decoration:underline}
+
+.abertura{background:var(--fundo);color:#fff;transition:background-color .45s;overflow:hidden}
+.topo{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;padding-block:20px}
+.topo b{font-size:1.15rem;margin-right:auto}
+.topo a{text-decoration:none;padding-block:8px}.topo a:hover{text-decoration:underline}
+.abertura h1{max-width:22ch;padding-top:clamp(20px,2.4vw,36px)}
+.palco{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,4vw,64px);align-items:start;padding-top:clamp(28px,3vw,40px)}
+.ramos{display:grid;margin-top:12px}
+.ramos button{font-family:inherit;font-weight:700;font-size:clamp(1.3rem,2.1vw,1.7rem);line-height:1.2;color:#fff;background:none;border:0;border-bottom:1px solid #ffffff40;padding:10px 0;text-align:left;cursor:pointer;display:flex;align-items:center;gap:0;transition:gap .2s}
+.ramos button::before{content:"";width:0;height:.62em;border-radius:3px;background:var(--apoio);transition:width .2s}
+.ramos button[aria-pressed=true]{color:var(--apoio);gap:14px}.ramos button[aria-pressed=true]::before{width:.62em}
+.ramos button:hover{color:var(--apoio)}
+.fala{margin:22px 0;max-width:44ch}
+.abertura .acao{background:var(--apoio);color:#10203a}
+.tela{border-radius:12px 12px 0 0;overflow:hidden;background:#fff;aspect-ratio:1264/800;margin-right:calc(-1 * max(0px,min(5vw,60px)))}
+
+.secao{padding-block:clamp(64px,9vw,120px)}
+.intro{max-width:60ch;margin-top:16px;color:var(--calma)}
+.obra{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:clamp(48px,6vw,84px)}
+.obra:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.obra:nth-of-type(even)>a{order:2}
+.obra>a{border-radius:10px;overflow:hidden;border:1px solid var(--linha)}
+.obra p{margin:14px 0 0;max-width:52ch}
+.obra ul{margin:16px 0 22px;padding-left:1.1em}.obra li{margin-top:5px}
+.elos{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.obra .acao{background:var(--fundo)}
+
+.pessoas{background:#e9f0f8}
+.trio{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px clamp(24px,3vw,44px);margin-top:44px}
+.trio figure{margin:0}.trio figure:first-child{grid-row:span 2}
+.trio img{border-radius:10px}
+.trio figcaption{margin-top:14px}.trio p{color:var(--calma);margin-top:4px;max-width:52ch}
+
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin:44px 0 0;padding:0;list-style:none;counter-reset:p}
+.passos li{counter-increment:p;border-top:4px solid var(--tinta);padding-top:16px}
+.passos li::before{content:counter(p);font-weight:800;font-size:1.5rem}
+.passos p{margin-top:8px;color:var(--calma)}
+.contato{background:var(--tinta);color:#fff}
+.contato .acao{background:#fff;color:var(--tinta)}
+.contato p{max-width:52ch;margin:18px 0 28px;color:#cfd8e6}
+[hidden]{display:none!important}
+@media(max-width:820px){
+ body{font-size:17px}
+ .palco,.obra,.obra:nth-of-type(even),.trio,.passos{grid-template-columns:minmax(0,1fr)}
+ .obra:nth-of-type(even)>a{order:0}
+ .trio figure:first-child{grid-row:auto}
+ .ramos{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+ .ramos button{font-size:1.15rem}.ramos button[aria-pressed=true]{gap:9px}
+ .tela{margin-right:0}
+}
+@media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="abertura faixa" id="abertura" data-ramo="odontologia">
+ <div class="meio">
+  <nav class="topo" aria-label="Principal"><b>Thiago Silva</b><a href="#projetos">Projetos</a><a href="#como">Como funciona</a><a href="#contato">Contato</a></nav>
+  <h1>Sites e sistemas para quem vive de atender gente</h1>
+  <div class="palco">
+   <div>
+    <p id="rot">Qual é a sua profissão?</p>
+    <div class="ramos" role="group" aria-labelledby="rot">
+     <button data-r="odontologia" aria-pressed="true">Dentista</button>
+     <button data-r="psicologia" aria-pressed="false">Psicologia</button>
+     <button data-r="advocacia" aria-pressed="false">Advocacia</button>
+     <button data-r="imoveis" aria-pressed="false">Corretor</button>
+    </div>
+    <div aria-live="polite"><p class="fala" id="fala">Mostre ao paciente, em 3D, o que precisa ser feito em cada dente. Agenda, retornos e caixa ficam no mesmo lugar.</p></div>
+    <a class="acao" id="abrir" href="https://thiago-porti.github.io/consultorio-odonto-3d/">Testar o sistema para dentista</a>
+   </div>
+   <div class="tela"><img id="foto" src="img/odonto.webp" width="1264" height="800" alt="Tela do sistema para dentista com o modelo 3D da boca"></div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="secao faixa" id="projetos"><div class="meio">
+ <h2>Abra e use, sem cadastro</h2>
+ <p class="intro">São demonstrações que funcionam direto no navegador, no computador ou no celular. As pessoas e os valores que aparecem nelas são fictícios.</p>
+
+ <article class="obra" data-ramo="odontologia"><a href="https://thiago-porti.github.io/consultorio-odonto-3d/"><img src="img/odonto.webp" width="1264" height="800" loading="lazy" alt="Ficha de paciente com odontograma 3D"></a><div><h3>Consultório odontológico 3D</h3><p>O dentista gira a boca do paciente na tela, toca no dente e marca o que precisa.</p><ul><li>Raio-X para ver raízes e implantes</li><li>Planos de tratamento, retornos e caixa</li><li>Mensagens prontas para o WhatsApp</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/consultorio-odonto-3d/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/consultorio-odonto-3d">Ver código</a></div></div></article>
+
+ <article class="obra" data-ramo="advocacia"><a href="https://thiago-porti.github.io/banca-juridica/"><img src="img/banca.webp" width="1264" height="800" loading="lazy" alt="Painel de advocacia com régua de prazos"></a><div><h3>Banca jurídica</h3><p>O advogado cola a publicação e vê o prazo contado dia a dia, para conferir antes de salvar.</p><ul><li>Casos, audiências e honorários</li><li>Conta para decidir se um acordo compensa</li><li>Procuração, contrato e recibo preenchidos</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/banca-juridica/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/banca-juridica">Ver código</a></div></div></article>
+
+ <article class="obra" data-ramo="imoveis"><a href="https://thiago-porti.github.io/morada-corretor/"><img src="img/morada.webp" width="1264" height="800" loading="lazy" alt="App do corretor com um bairro em 3D"></a><div><h3>Morada, app do corretor</h3><p>A carteira de imóveis vira um bairro em 3D, e o corretor vê quantos clientes combinam com cada um.</p><ul><li>Funil, visitas, propostas e comissões</li><li>Maquete 3D de cada imóvel</li><li>Lembretes de aniversário e de mudança</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/morada-corretor/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/morada-corretor">Ver código</a></div></div></article>
+
+ <article class="obra" data-ramo="psicologia"><a href="https://thiago-porti.github.io/entrelinha-psicologia/"><img src="img/entrelinha.webp" width="1264" height="800" loading="lazy" alt="Site de psicologia com duas poltronas ligadas por um fio"></a><div><h3>Entrelinha, site de psicologia</h3><p>Ajuda quem quer começar terapia e não sabe o que dizer. A psicóloga recebe o pedido no painel dela.</p><ul><li>Primeira mensagem montada com toques</li><li>Preferências de contato discreto</li><li>Fila de espera e agenda da semana</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/entrelinha-psicologia/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/entrelinha-psicologia">Ver código</a></div></div></article>
+
+ <article class="obra" data-ramo="psicologia"><a href="https://thiago-porti.github.io/clareia-consultorio/"><img src="img/clareia.webp" width="1264" height="800" loading="lazy" alt="Sistema de gestão de consultório de psicologia"></a><div><h3>Clareia, gestão do consultório</h3><p>Para a psicóloga registrar as sessões e fechar o mês sem refazer as contas.</p><ul><li>O que retomar com cada paciente</li><li>Cobrança pronta e controle de recibos</li><li>Declarações, contratos e termos</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/clareia-consultorio/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/clareia-consultorio">Ver código</a></div></div></article>
+</div></section>
+
+<section class="secao faixa pessoas"><div class="meio">
+ <h2>Sites feitos para profissionais do Recife</h2>
+ <div class="trio">
+  <figure><img src="img/neia.webp" width="1264" height="800" loading="lazy" alt="Site da Dra. Neia Odonto"><figcaption><h3>Dra. Neia Odonto</h3><p>Harmonização, facetas e implantes no Pina, com fotos de resultados e agendamento pelo WhatsApp.</p><p><a href="https://dra-n-lia-maria.vercel.app">Visitar o site</a></p></figcaption></figure>
+  <figure><img src="img/camilla.webp" width="1264" height="800" loading="lazy" alt="Site da Dra. Camilla Paiva"><figcaption><h3>Dra. Camilla Paiva</h3><p>Site de cirurgiã-dentista. <a href="https://github.com/THIAGO-PORTI/Dra.-Camilla-Paiva">Ver código</a></p></figcaption></figure>
+  <figure><img src="img/karollayny.webp" width="1264" height="800" loading="lazy" alt="Página de Karollayny Beatriz"><figcaption><h3>Karollayny Beatriz</h3><p>Página de apresentação de estudante de Odontologia.</p></figcaption></figure>
+ </div>
+</div></section>
+
+<section class="secao faixa" id="como"><div class="meio">
+ <h2>Como funciona</h2>
+ <ol class="passos">
+  <li><h3>Você conta como atende</h3><p>O que toma seu tempo hoje e o que o cliente precisa encontrar.</p></li>
+  <li><h3>Eu monto uma versão sua</h3><p>Com seu nome, suas cores e seus serviços, para você testar antes de decidir.</p></li>
+  <li><h3>O site vai para o ar</h3><p>Publicado e pronto para abrir no computador e no celular.</p></li>
+ </ol>
+</div></section>
+</main>
+
+<footer class="secao faixa contato" id="contato"><div class="meio">
+ <h2>Quer um desses com o seu nome?</h2>
+ <p>Me diga sua profissão e o que você precisa resolver. Eu respondo com uma ideia para o seu caso.</p>
+ <div class="elos"><a class="acao" id="zap" hidden>Chamar no WhatsApp</a><a class="acao" href="https://www.linkedin.com/in/thiago-silva49/">Falar pelo LinkedIn</a><a href="https://github.com/THIAGO-PORTI">Ver meu GitHub</a></div>
+</div></footer>
+
+<script>
+// Preencha com DDI + DDD + número, só dígitos. Ex.: '5581999999999'. Vazio esconde o botão.
+const WHATSAPP = '';
+
+const base = 'https://thiago-porti.github.io/';
+const ramos = {
+  odontologia: ['odonto', 'consultorio-odonto-3d', 'Testar o sistema para dentista', 'Mostre ao paciente, em 3D, o que precisa ser feito em cada dente. Agenda, retornos e caixa ficam no mesmo lugar.', 'Tela do sistema para dentista com o modelo 3D da boca'],
+  psicologia: ['entrelinha', 'entrelinha-psicologia', 'Testar o site de psicologia', 'Receba quem quer começar terapia com calma e discrição. Os pedidos caem na sua fila de espera.', 'Site de psicologia com duas poltronas ligadas por um fio'],
+  advocacia: ['banca', 'banca-juridica', 'Testar o painel de advocacia', 'Cole a publicação e veja o prazo contado dia a dia. Casos, audiências e honorários na mesma tela.', 'Painel de advocacia com régua de prazos'],
+  imoveis: ['morada', 'morada-corretor', 'Testar o app do corretor', 'Veja sua carteira como um bairro em 3D e descubra quais clientes combinam com cada imóvel.', 'App do corretor com um bairro em 3D']
+};
+const $ = id => document.getElementById(id);
+const botoes = document.querySelectorAll('.ramos button');
+botoes.forEach(b => b.addEventListener('click', () => {
+  const [img, pasta, texto, fala, alt] = ramos[b.dataset.r];
+  botoes.forEach(x => x.setAttribute('aria-pressed', x === b));
+  $('abertura').dataset.ramo = b.dataset.r;
+  $('foto').src = `img/${img}.webp`; $('foto').alt = alt;
+  $('fala').textContent = fala;
+  $('abrir').href = base + pasta + '/'; $('abrir').textContent = texto;
+}));
+if (WHATSAPP) {
+  $('zap').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Oi, Thiago! Vi seu portfólio e quero um site para o meu negócio.')}`;
+  $('zap').hidden = false;
+}
+</script>
+</body>
+</html>
