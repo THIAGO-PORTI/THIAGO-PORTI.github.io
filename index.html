@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thiago Silva, sites e sistemas para quem atende</title>
-<meta name="description" content="Sites e sistemas para psicólogas, advogados, corretores de imóveis e dentistas. Abra as demonstrações e teste no seu navegador.">
+<meta name="description" content="Sites e sistemas para psicólogas, advogados, corretores de imóveis, dentistas, nutricionistas e clínicas de estética. Abra as demonstrações e teste no seu navegador.">
 <meta property="og:title" content="Thiago Silva, sites e sistemas para quem atende">
 <meta property="og:description" content="Escolha sua profissão e teste um sistema feito para ela.">
 <meta property="og:image" content="https://thiago-porti.github.io/img/odonto.webp">
@@ -17,6 +17,8 @@
 [data-ramo=psicologia]{--fundo:#2a3d9c;--apoio:#ffb09f}
 [data-ramo=advocacia]{--fundo:#0f3b2e;--apoio:#e3bf7a}
 [data-ramo=imoveis]{--fundo:#1747a0;--apoio:#ffc2ad}
+[data-ramo=nutricao]{--fundo:#12633d;--apoio:#ffc02e}
+[data-ramo=estetica]{--fundo:#43122a;--apoio:#f2bfc1}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:#fff;color:var(--tinta);font:18px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
@@ -40,7 +42,7 @@ a{color:inherit;text-underline-offset:4px}
 .abertura h1{max-width:22ch;padding-top:clamp(20px,2.4vw,36px)}
 .palco{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,4vw,64px);align-items:start;padding-top:clamp(28px,3vw,40px)}
 .ramos{display:grid;margin-top:12px}
-.ramos button{font-family:inherit;font-weight:700;font-size:clamp(1.3rem,2.1vw,1.7rem);line-height:1.2;color:#fff;background:none;border:0;border-bottom:1px solid #ffffff40;padding:10px 0;text-align:left;cursor:pointer;display:flex;align-items:center;gap:0;transition:gap .2s}
+.ramos button{font-family:inherit;font-weight:700;font-size:clamp(1.3rem,2.1vw,1.7rem);line-height:1.2;color:#fff;background:none;border:0;border-bottom:1px solid #ffffff40;padding:7px 0;text-align:left;cursor:pointer;display:flex;align-items:center;gap:0;transition:gap .2s}
 .ramos button::before{content:"";width:0;height:.62em;border-radius:3px;background:var(--apoio);transition:width .2s}
 .ramos button[aria-pressed=true]{color:var(--apoio);gap:14px}.ramos button[aria-pressed=true]::before{width:.62em}
 .ramos button:hover{color:var(--apoio)}
@@ -97,6 +99,8 @@ a{color:inherit;text-underline-offset:4px}
      <button data-r="psicologia" aria-pressed="false">Psicologia</button>
      <button data-r="advocacia" aria-pressed="false">Advocacia</button>
      <button data-r="imoveis" aria-pressed="false">Corretor</button>
+     <button data-r="nutricao" aria-pressed="false">Nutrição</button>
+     <button data-r="estetica" aria-pressed="false">Estética</button>
     </div>
     <div aria-live="polite"><p class="fala" id="fala">Mostre ao paciente, em 3D, o que precisa ser feito em cada dente. Agenda, retornos e caixa ficam no mesmo lugar.</p></div>
     <a class="acao" id="abrir" href="https://thiago-porti.github.io/consultorio-odonto-3d/">Testar o sistema para dentista</a>
@@ -120,6 +124,10 @@ a{color:inherit;text-underline-offset:4px}
  <article class="obra" data-ramo="psicologia"><a href="https://thiago-porti.github.io/entrelinha-psicologia/"><img src="img/entrelinha.webp" width="1264" height="800" loading="lazy" alt="Site de psicologia com duas poltronas ligadas por um fio"></a><div><h3>Entrelinha, site de psicologia</h3><p>Ajuda quem quer começar terapia e não sabe o que dizer. A psicóloga recebe o pedido no painel dela.</p><ul><li>Primeira mensagem montada com toques</li><li>Preferências de contato discreto</li><li>Fila de espera e agenda da semana</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/entrelinha-psicologia/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/entrelinha-psicologia">Ver código</a></div></div></article>
 
  <article class="obra" data-ramo="psicologia"><a href="https://thiago-porti.github.io/clareia-consultorio/"><img src="img/clareia.webp" width="1264" height="800" loading="lazy" alt="Sistema de gestão de consultório de psicologia"></a><div><h3>Clareia, gestão do consultório</h3><p>Para a psicóloga registrar as sessões e fechar o mês sem refazer as contas.</p><ul><li>O que retomar com cada paciente</li><li>Cobrança pronta e controle de recibos</li><li>Declarações, contratos e termos</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/clareia-consultorio/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/clareia-consultorio">Ver código</a></div></div></article>
+
+ <article class="obra" data-ramo="nutricao"><a href="https://thiago-porti.github.io/feira-nutricao/"><img src="img/feira.webp" width="1264" height="800" loading="lazy" alt="Site de nutrição com um prato colorido"></a><div><h3>Feira, site de nutrição</h3><p>A pessoa monta o prato com comida da região e já sai com a lista de feira. A nutricionista acompanha tudo no painel.</p><ul><li>Prato interativo para café, almoço e jantar</li><li>Frutas da época e receitas</li><li>Planos prontos para enviar no WhatsApp</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/feira-nutricao/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/feira-nutricao">Ver código</a></div></div></article>
+
+ <article class="obra" data-ramo="estetica"><a href="https://thiago-porti.github.io/camada-estetica/"><img src="img/camada.webp" width="1264" height="800" loading="lazy" alt="Site de estética com as camadas da pele"></a><div><h3>Camada, site de estética</h3><p>Mostra em que camada da pele cada procedimento age e ajuda a cliente a se planejar antes de uma festa.</p><ul><li>Datas calculadas até o dia do evento</li><li>Rotina de cuidados por tipo de pele</li><li>Painel com salas, pacotes e mensagens</li></ul><div class="elos"><a class="acao" href="https://thiago-porti.github.io/camada-estetica/">Abrir demonstração</a><a href="https://github.com/THIAGO-PORTI/camada-estetica">Ver código</a></div></div></article>
 </div></section>
 
 <section class="secao faixa pessoas"><div class="meio">
@@ -156,7 +164,9 @@ const ramos = {
   odontologia: ['odonto', 'consultorio-odonto-3d', 'Testar o sistema para dentista', 'Mostre ao paciente, em 3D, o que precisa ser feito em cada dente. Agenda, retornos e caixa ficam no mesmo lugar.', 'Tela do sistema para dentista com o modelo 3D da boca'],
   psicologia: ['entrelinha', 'entrelinha-psicologia', 'Testar o site de psicologia', 'Receba quem quer começar terapia com calma e discrição. Os pedidos caem na sua fila de espera.', 'Site de psicologia com duas poltronas ligadas por um fio'],
   advocacia: ['banca', 'banca-juridica', 'Testar o painel de advocacia', 'Cole a publicação e veja o prazo contado dia a dia. Casos, audiências e honorários na mesma tela.', 'Painel de advocacia com régua de prazos'],
-  imoveis: ['morada', 'morada-corretor', 'Testar o app do corretor', 'Veja sua carteira como um bairro em 3D e descubra quais clientes combinam com cada imóvel.', 'App do corretor com um bairro em 3D']
+  imoveis: ['morada', 'morada-corretor', 'Testar o app do corretor', 'Veja sua carteira como um bairro em 3D e descubra quais clientes combinam com cada imóvel.', 'App do corretor com um bairro em 3D'],
+  nutricao: ['feira', 'feira-nutricao', 'Testar o site de nutrição', 'Seu paciente monta o prato, vê as frutas da época e pede a consulta. Você envia o plano pelo WhatsApp.', 'Site de nutrição com um prato colorido'],
+  estetica: ['camada', 'camada-estetica', 'Testar o site de estética', 'Explique cada procedimento sem complicar e ajude a cliente a planejar as datas. Pacotes e salas ficam no painel.', 'Site de estética com as camadas da pele']
 };
 const $ = id => document.getElementById(id);
 const botoes = document.querySelectorAll('.ramos button');

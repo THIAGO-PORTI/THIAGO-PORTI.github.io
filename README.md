@@ -1,6 +1,6 @@
 # 🚀 Portfólio de Thiago Silva
 
-Sites e sistemas para profissionais que atendem pessoas: psicólogas, advogados, corretores e dentistas.
+Sites e sistemas para profissionais que atendem pessoas: psicólogas, advogados, corretores, dentistas, nutricionistas e clínicas de estética.
 
 **🔗 No ar:** https://thiago-porti.github.io/
 
